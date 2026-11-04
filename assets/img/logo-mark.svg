@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Mac_IT">
+  <!-- Isotipo Mac_IT: una "M" de trazo técnico sobre bloque azul profundo
+       y el guion bajo del nombre convertido en cursor cyan. -->
+  <rect width="40" height="40" rx="8" fill="#0A1A33"/>
+  <path d="M10 27V12l10 9.5L30 12v15" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="10" y="30" width="20" height="3.5" fill="#22D3EE"/>
+</svg>
