@@ -200,7 +200,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .hero-main .lead { color: var(--on-dark-2); max-width: 56ch; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .hero-photo { aspect-ratio: 4 / 3; }
-.hero-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap); }
+.hero-facts { display: grid; grid-template-columns: 1fr; gap: var(--gap); }
 .fact { display: flex; flex-direction: column; gap: 4px; padding: 20px; }
 .fact strong { font-family: var(--font-display); font-size: var(--fs-lead); font-weight: 800; letter-spacing: -0.01em; }
 .fact span { font-size: var(--fs-small); line-height: 1.4; }
@@ -407,7 +407,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
    ========================================================================= */
 @media (min-width: 640px) {
   .hero-main { min-height: 460px; }
-  .hero-facts { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .hero-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .value-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .value-intro { grid-column: 1 / -1; }
   .picker-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -415,7 +415,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .clients-board { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .clients-intro { grid-column: 1 / -1; }
   .field-row { grid-template-columns: 1fr 1fr; }
-  .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .metrics-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .metric-main { grid-column: 1 / -1; }
 }
@@ -479,7 +479,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .contact-info { grid-column: 1 / 6; padding-bottom: 0; }
   .form-tile { grid-column: 6 / 13; padding: clamp(28px, 3vw, 48px); }
 
-  .footer-grid { grid-template-columns: 2fr 1fr 1.4fr 1.6fr; }
+  .footer-grid { grid-template-columns: 2fr 1fr 1.4fr; }
   .footer-about { grid-column: auto; }
   .wa-float { right: 24px; bottom: 24px; }
 }
